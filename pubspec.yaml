@@ -1,0 +1,67 @@
+name: lace_up_bags
+description: A premium bags shopping app
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/birkin30.png
+    - assets/boychanel.png
+    - assets/CapucinesMM.png
+    - assets/chanel19.png
+    - assets/classicflap.png
+    - assets/Constance28.png
+    - assets/kelly28.png
+    - assets/NeverfullMM.png
+    - assets/speedy30.png
+    - assets/pillow_tabby.png
+    - assets/coach_tabby.png
+    - assets/splash_screen.png
+    - assets/cover.png
+    - assets/Whitney_Shoulder_Bag.png
+    - assets/Hamilton_Satchel.png
+    - assets/Bedford_Crossbody.png
+    - assets/Mercer_Gallery.png
+    - assets/Jet_Set_Travel_Tote.png
+    - assets/Ophidia_Tote.png
+    - assets/Soho_Disco_Bag.png
+    - assets/Jackie_1961.png
+    - assets/Dionysus_GG_Supreme.png
+    - assets/GG_Marmont_Matelassé.png
+    - assets/Beat_Shoulder_Bag.png
+    - assets/Alma_BB.png
+    - assets/Classic_Leather_Tote.png
+    - assets/Boxy_Crossbody.png
+    - assets/Cassie_Crossbody.png
+    - assets/Chanel_Vanity_Case.png
+    - assets/Cleo_Brushed_Leather.png
+    - assets/Prada_Re_Edition_2005_Nylon.png
+    - assets/Diagramme_Shoulder_Bag.png
+    - assets/Double_Tote.png
+    - assets/Quilted_Shoulder_Bag.png
+    - assets/Top_Handle_Mini_Bag.png
+    - assets/Hobo_ShoulderBag.png
+    - assets/Tote_Bag_with_Pouch.png
+    - assets/Galleria_Saffiano.png
+    - assets/Willis_Top_Handle_18.png
+    - assets/Picotin_Lock.png
+    - assets/Evelyne_III_PM.png
+    - assets/Gabrielle_Hobo.png
